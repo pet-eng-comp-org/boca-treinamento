@@ -1,6 +1,6 @@
 # BOCA de treinamento do Topcom: a boca-web oficial (boca-docker 1.2.3, BOCA 1.5.24)
 # com as personalizações do PET por cima: visual do Topcom, tela de login e autocadastro.
-FROM ghcr.io/pet-eng-comp-org/boca-treinamento/web-base:1.2.3-20261026@sha256:42f30484dbf42558b37e720742cda2b4f21c6b39ac1a2acf4c87ef6ac6fd9e26
+FROM ghcr.io/pet-eng-comp-org/boca-treinamento/web-base:1.2.3-20261130@sha256:3031a218b6dfa4743b9e66cc3f0312162d56c57862d78b962b5629d6049bf012
 
 LABEL org.opencontainers.image.source="https://github.com/pet-eng-comp-org/boca-treinamento"
 
