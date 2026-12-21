@@ -3,7 +3,7 @@
 services:
   web:
     container_name: boca-treinamento_web
-    image: ghcr.io/pet-eng-comp-org/boca-treinamento/web:sha-422c22436ef9e411cf61c6fc527118b6ffac2243@sha256:5fd2e75459bf041b840cab7c16680f96615184193a4c36b5495d7b58138c34d8
+    image: ghcr.io/pet-eng-comp-org/boca-treinamento/web:sha-ed2f15effacce18e079cb4a9cb13cf9fde7b55a0@sha256:af44440b39892d1923aa259ce7d3a3bad8d2071e1eb26c43309cd18ab5fd2854
     restart: unless-stopped
     logging:
       driver: json-file
@@ -68,7 +68,7 @@ services:
   # Imagem de jail/: a boca-jail com o veredito clássico (4 do compare = YES), ver README.
   jail:
     container_name: boca-treinamento_jail
-    image: ghcr.io/pet-eng-comp-org/boca-treinamento/jail:sha-422c22436ef9e411cf61c6fc527118b6ffac2243@sha256:b5f534f4013d99025bd933cf0c7ba462a001850421bffa47fac2c767833da539
+    image: ghcr.io/pet-eng-comp-org/boca-treinamento/jail:sha-ed2f15effacce18e079cb4a9cb13cf9fde7b55a0@sha256:a27e89bfa8051258acea86375472a7d79e41b0233e5ac52579a4329bdadde210
     privileged: true
     restart: unless-stopped
     logging:
